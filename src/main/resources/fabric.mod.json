@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "maliboost",
+  "version": "${version}",
+  "name": "MaliBoost",
+  "description": "A conservative client-side particle rendering toggle for Minecraft 1.21.11.",
+  "authors": ["MaliBoost"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.maliboost.client.MaliBoostClient"]
+  },
+  "mixins": [
+    {
+      "config": "maliboost.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.140.0"
+  }
+}
